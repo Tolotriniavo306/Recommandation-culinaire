@@ -1,0 +1,21 @@
+# Dossiers virtuels (très lourds, jamais à pousser)
+venv/
+.venv/
+env/
+.env/
+
+# Fichiers de cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers de configuration ou secrets
+.env
+*.log
+.vscode/
+.idea/

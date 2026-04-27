@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1, "name": "Spaghetti Carbonara", "cuisine": "Italien", 
+    "score": 0, "image_url": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=500",
+    "ingredients": ["Spaghetti", "Œufs", "Pancetta", "Pecorino Romano", "Poivre"]
+  },
+  {
+    "id": 2, "name": "Sushi Saumon", "cuisine": "Japonais", 
+    "score": 0, "image_url": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500",
+    "ingredients": ["Riz à sushi", "Saumon frais", "Nori", "Vinaigre de riz", "Wasabi"]
+  },
+  {
+    "id": 3, "name": "Tacos Poulet", "cuisine": "Mexicain", 
+    "score": 0, "image_url": "https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?w=500",
+    "ingredients": ["Tortillas", "Poulet", "Avocat", "Oignons", "Coriandre", "Citron vert"]
+  },
+  {
+    "id": 4, "name": "Ratatouille", "cuisine": "Français", 
+    "score": 0, "image_url": "https://images.unsplash.com/photo-1572453800999-e8d2d1589b7c?w=500",
+    "ingredients": ["Aubergine", "Courgette", "Poivron", "Tomate", "Ail", "Huile d'olive"]
+  },
+  {
+    "id": 5, "name": "Salade Grecque", "cuisine": "Grec", 
+    "score": 0, "image_url": "https://images.unsplash.com/photo-1540189549336-e6e99c3676fe?w=500",
+    "ingredients": ["Tomate", "Concombre", "Feta", "Olives Kalamata", "Oignon rouge"]
+  },
+  {
+    "id": 6, "name": "Burger Gourmet", "cuisine": "Américain", 
+    "score": 0, "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500",
+    "ingredients": ["Pain bun", "Steak haché", "Cheddar", "Laitue", "Tomate", "Sauce secrète"]
+  },
+  {
+    "id": 7, "name": "Pad Thaï", "cuisine": "Thaïlandais", 
+    "score": 0, "image_url": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=500",
+    "ingredients": ["Nouilles de riz", "Crevettes", "Tofu", "Cacahuètes", "Pousses de soja"]
+  },
+  {
+    "id": 8, "name": "Pizza Margherita", "cuisine": "Italien", 
+    "score": 0, "image_url": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500",
+    "ingredients": ["Pâte à pizza", "Sauce tomate", "Mozzarella di bufala", "Basilic frais"]
+  },
+  {
+    "id": 9, "name": "Curry de Poulet", "cuisine": "Indien", 
+    "score": 0, "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b24898f?w=500",
+    "ingredients": ["Poulet", "Lait de coco", "Poudre de curry", "Gingembre", "Ail"]
+  },
+  {
+    "id": 10, "name": "Poke Bowl", "cuisine": "Hawaïen", 
+    "score": 0, "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500",
+    "ingredients": ["Riz", "Thon cru", "Edamame", "Mangue", "Algues", "Grainés de sésame"]
+  }
+]

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Catalogue - Système de Recommandation Culinaire</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #1a1625; color: #e0d8f0; margin: 0; padding: 0; }
+        header { background: #251f33; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #4a3f63; }
+        header h2 { margin: 0; color: #a78bfa; }
+        .nav-links a { color: #d8b4fe; text-decoration: none; margin-left: 20px; font-weight: bold; }
+        .nav-links a:hover { color: #ffffff; }
+        
+        .main-container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+        
+        /* Les cartes restent exactement comme avant */
+        .recipe-card, .item, .history-card { background: #251f33; padding: 30px; border-radius: 20px; border: 1px solid #4a3f63; }
+        
+        button { padding: 12px 25px; border-radius: 10px; border: none; cursor: pointer; font-weight: bold; color: white; margin: 5px; }
+        .btn-like { background-color: #7c3aed; }
+        .btn-dislike { background-color: #4c1d95; }
+        .btn-pass { background-color: #6d28d9; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Système de Recommandation Culinaire</h2>
+    <nav class="nav-links">
+        <a href="/">Accueil</a>
+        <a href="/catalog">Catalogue</a>
+        <a href="/history">Historique</a>
+    </nav>
+</header>
+
+<div class="main-container">
+    <h1>Toutes nos recettes</h1>
+    <div class="grid">
+        {% for r in recipes %}
+        <div class="item">
+            <img src="{{ r.image_url }}">
+            <h3>{{ r.name }}</h3>
+            <p>Score : {{ r.score }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Historique - Recommandateur Culinaire</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #1a1625; color: #e0d8f0; margin: 0; padding: 0; }
+        
+        /* Header harmonisé */
+        header { background: #251f33; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #4a3f63; }
+        header h2 { margin: 0; color: #a78bfa; }
+        .nav-links a { color: #d8b4fe; text-decoration: none; margin-left: 20px; font-weight: bold; transition: 0.3s; }
+        .nav-links a:hover { color: #ffffff; }
+        
+        .main-container { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        
+        /* Style des cartes historique */
+        .history-card { 
+            background: #251f33; 
+            padding: 20px; 
+            margin-bottom: 15px; 
+            border-radius: 15px; 
+            border: 1px solid #4a3f63; 
+            display: flex; 
+            align-items: center; 
+            gap: 20px;
+            transition: transform 0.2s;
+        }
+        .history-card:hover { transform: scale(1.01); border-color: #a78bfa; }
+        
+        .history-card img { width: 80px; height: 80px; object-fit: cover; border-radius: 10px; }
+        
+        .btn-clear { 
+            background: #7c3aed; color: white; border: none; padding: 10px 20px; 
+            border-radius: 8px; cursor: pointer; margin-bottom: 20px; font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>Recommandateur Culinaire</h2>
+        <nav class="nav-links">
+            <a href="/">Accueil</a>
+            <a href="/catalog">Catalogue</a>
+            <a href="/history">Historique</a>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        <h1>Historique des votes</h1>
+        
+        <button class="btn-clear" onclick="window.location.href='/clear_history'">Vider l'historique</button>
+
+        {% if not history %}
+            <p>Aucun historique pour le moment.</p>
+        {% endif %}
+
+        {% for item in history %}
+            <div class="history-card">
+                {% if item.image_url %}
+                    <img src="{{ item.image_url }}" alt="Plat">
+                {% endif %}
+                
+                <div>
+                    <strong style="font-size: 1.2em;">{{ item.name }}</strong><br>
+                    <span style="color: #a78bfa;">{{ item.action }}</span>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+
+</body>
+</html>
